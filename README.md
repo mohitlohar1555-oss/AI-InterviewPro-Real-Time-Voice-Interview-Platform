@@ -1,9 +1,28 @@
-# AI InterviewPro — Real-Time AI Interview & Candidate Assessment Platform
+# AI InterviewPro — Real-Time Voice Interview Platform
 
-Built by **Mohit Gadilohar**. Candidates attend technical/HR interviews in the
-browser: the AI interviewer speaks questions, listens to voice (or text)
-answers, evaluates them against domain reference rubrics, assesses
-communication, and generates a detailed report with a final score out of 100.
+Built by **Mohit Gadilohar** ([GitHub](https://github.com/mohitlohar1555-oss) ·
+[LinkedIn](https://www.linkedin.com/in/mohit-gadilohar-devops/)).
+
+A real face-to-face voice interview in the browser — **not a chatbot**.
+Alex, a real acting AI interviewer (hands moving, mouth opening while he
+speaks, nodding and listening), greets you by name, asks every question
+aloud in a natural human voice, listens to your real voice answer, speaks
+your marks back, and writes the question, marks and grammar corrections on
+a digital board. Anyone from any field can open the website, register, and
+practice.
+
+**Live interview studio (advanced light UI):** white sidebar with
+InterviewPro logo · white + soft lavender background · purple-to-blue
+gradient accents · Alex acting video in a rounded card with ● Recording,
+name badge, your camera picture-in-picture and round call controls ·
+live voice waveform · "YOUR TURN — SPEAK NOW" caption bar · 📋 Digital
+Board (light whiteboard) · green Overall Score card with score ring ·
+Skill Breakdown animated bars · AI Video Score radar · 📊 Mini Dashboard
+(total interviews, best and average score, live marks) · AI Coach Chat.
+
+**Report card:** Completed pill, big green score **/100**, Overall
+Performance, and green bars each out of 100 — Technical Knowledge,
+Communication Skills, Answer Accuracy, Problem Solving, Grammar & Fluency.
 
 ## Architecture
 
@@ -30,7 +49,9 @@ CI/CD: Jenkinsfile (test → Docker build → ECR push → EC2 deploy → health
 
 ```
 ai-interviewpro/
-├── frontend/index.html      Complete SPA UI (dark navy/blue/white)
+├── frontend/
+│   ├── index.html           Premium purple studio UI (Alex + digital board)
+│   └── assets/              interviewer.jpg + interviewer.mp4 (acting Alex)
 ├── backend/
 │   ├── server.js            API: auth, interviews, results, admin
 │   ├── evaluator.js         AI + rubric evaluation, communication analysis
@@ -81,18 +102,19 @@ question. Without a key, the built-in rubric evaluator scores concept-group
 coverage with multiple accepted phrasings plus depth/structure signals —
 not single-keyword matching.
 
-## Face-to-face voice interview (all fields)
+## Real voice interview (all fields)
 
-The interview room is a video-call style screen: AI interviewer tile on one
-side, candidate camera tile on the other (camera is local practice only —
-nothing recorded or uploaded). The AI speaks each question aloud, then
-listens automatically; live captions show the question and the candidate's
-words. After each answer the candidate sees marks for that answer, feedback,
-and specific grammar mistakes with corrections. Domains cover IT (AWS,
-DevOps, Docker, Linux, Jenkins, Python, Java, Data Science, Full Stack) and
-non-IT fields (Marketing, Finance, Healthcare, Mechanical, Civil,
-Electrical, Teaching, Sales & BPO, General/Fresher) plus HR — anyone can
-open the website, register, and practice.
+Use Chrome or Edge and allow microphone + camera. Alex greets you by name,
+speaks each question while his mouth and hands move, then listens
+automatically — you just speak. After your answer he speaks back your
+marks (for example, "That answer scored 91 out of 100") or explains what
+was missing, and the digital board shows marks, feedback and specific
+grammar mistakes with corrections. At the end he announces your final
+score out of 100. Camera is local practice only — nothing is recorded or
+uploaded. Domains cover IT (AWS, DevOps, Docker, Linux, Jenkins, Python,
+Java, Data Science, Full Stack) and non-IT fields (Marketing, Finance,
+Healthcare, Mechanical, Civil, Electrical, Teaching, Sales & BPO,
+General/Fresher) plus HR.
 
 ## Scoring (sums to 100)
 
